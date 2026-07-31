@@ -1,0 +1,11 @@
+{
+  "name": "English Language School — Matagalpa",
+  "short_name": "ELS Matagalpa",
+  "icons": [
+    { "src": "statics/brand/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "statics/brand/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "theme_color": "#163528",
+  "background_color": "#f3f0e8",
+  "display": "browser"
+}
