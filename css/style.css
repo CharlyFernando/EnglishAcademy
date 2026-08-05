@@ -97,7 +97,6 @@ button {
   padding: 0 var(--space-3);
 }
 
-/* PC: ~20% de margen a cada lado (contenido al 60%) */
 @media (min-width: 1101px) {
   .wrap {
     width: 60%;
@@ -259,12 +258,10 @@ nav ul a:hover::after {
 
 .hero-main {
   transform: scale(1.04) translate3d(0, 0, 0);
-  /* Pulso lento: acercar / alejar, casi imperceptible */
   animation: heroKen 48s ease-in-out infinite alternate;
   will-change: transform;
 }
 
-/* Escritorio: foto vertical completa (contain) sobre relleno ambiental difuminado */
 @media (min-width: 1024px) {
   .hero-ambient {
     display: block;
@@ -286,7 +283,6 @@ nav ul a:hover::after {
   inset: 0;
 }
 
-/* Pantallas muy anchas: foto horizontal, encaja natural con cover */
 @media (min-width: 1400px) {
   .hero-ambient {
     display: none;
@@ -422,8 +418,6 @@ nav ul a:hover::after {
   color: var(--paper);
   margin-top: 4px;
 }
-
-/* Buttons */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -1213,7 +1207,6 @@ textarea.form-control {
    RESPONSIVE
    ========================================================================== */
 
-/* Pantalla dividida / tablet: cards siguen horizontales, más compactas */
 @media (max-width: 1100px) {
   .hero-content {
     grid-template-columns: 1fr;
@@ -1267,7 +1260,6 @@ textarea.form-control {
   }
 }
 
-/* Móvil estrecho: recién ahí apilar imagen arriba */
 @media (max-width: 900px) {
   .why-grid {
     grid-template-columns: 1fr;

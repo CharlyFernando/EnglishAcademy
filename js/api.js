@@ -11,7 +11,6 @@ const streamStatusText = document.getElementById('streamStatusText');
 const btnNewQuote = document.getElementById('btnNewQuote');
 
 function apiBase() {
-  // Evita rutas rotas al abrir con file:// (usa path relativo)
   if (location.protocol === 'file:') return null;
   return '/api/quote';
 }

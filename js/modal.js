@@ -7,8 +7,6 @@ const modalCloseBtn = document.getElementById('modalClose');
 const modalFormView = document.getElementById('modalFormView');
 const modalStreamView = document.getElementById('modalStreamView');
 const serviceSelect = document.getElementById('servicioSelect');
-
-// Service mapping
 const serviceMap = {
   legal: 'Traducción legal',
   general: 'Traducción general',
@@ -25,12 +23,11 @@ function openModal(serviceKey = null) {
     serviceSelect.value = serviceMap[serviceKey];
   }
   
-  // Reset views
   modalFormView.style.display = 'block';
   modalStreamView.style.display = 'none';
   
   modalOverlay.classList.add('active');
-  document.body.style.overflow = 'hidden'; // Prevent background scrolling
+  document.body.style.overflow = 'hidden';
 }
 
 /**
@@ -40,8 +37,6 @@ function closeModal() {
   modalOverlay.classList.remove('active');
   document.body.style.overflow = '';
 }
-
-// Event Listeners
 if (modalCloseBtn) {
   modalCloseBtn.addEventListener('click', closeModal);
 }
@@ -53,14 +48,10 @@ if (modalOverlay) {
     }
   });
 }
-
-// Close on Escape Key
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape' && modalOverlay.classList.contains('active')) {
     closeModal();
   }
 });
-
-// Export functions globally
 window.openModal = openModal;
 window.closeModal = closeModal;

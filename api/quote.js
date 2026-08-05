@@ -4,7 +4,6 @@
 // ==========================================================================
 
 export default async function handler(req, res) {
-  // Set CORS headers
   res.setHeader('Access-Control-Allow-Credentials', true);
   res.setHeader('Access-Control-Allow-Origin', '*');
   res.setHeader('Access-Control-Allow-Methods', 'GET,OPTIONS,PATCH,DELETE,POST,PUT');
@@ -26,7 +25,7 @@ export default async function handler(req, res) {
     const payload = req.body;
 
     // Configurable via Vercel Environment Variables: N8N_WEBHOOK_URL
-    const n8nWebhookUrl = process.env.N8N_WEBHOOK_URL || 'https://tu-instancia.app.n8n.cloud/webhook/cotizacion';
+    const n8nWebhookUrl = process.env.N8N_WEBHOOK_URL || 'https://hotaru07l.app.n8n.cloud/webhook/cotizacion-els';
 
     const n8nResponse = await fetch(n8nWebhookUrl, {
       method: 'POST',

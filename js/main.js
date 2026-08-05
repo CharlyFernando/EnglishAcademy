@@ -6,7 +6,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const revealSelector = '.reveal, .reveal-left, .reveal-right';
   const revealElements = Array.from(document.querySelectorAll(revealSelector));
 
-  // Stagger dentro de cada grupo hermano (cards, var-grid, etc.)
   const groups = new Map();
   revealElements.forEach((el) => {
     const parent = el.parentElement;
